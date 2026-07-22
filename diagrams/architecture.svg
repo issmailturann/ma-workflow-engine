@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 340" role="img" aria-label="ma-workflow-engine module overview: four modules over a shared PostgreSQL data model with an append-only audit log">
+  <rect x="0" y="0" width="890" height="340" fill="#FFFFFF"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L8 4 L0 8 z" fill="#171A1F"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="40" y="30" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10" letter-spacing="2" fill="#A7ADB5">MA-WORKFLOW-ENGINE</text>
+  <text x="40" y="54" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#171A1F">Module overview</text>
+
+  <!-- Module: Deal Pipeline (single cobalt accent) -->
+  <rect x="40" y="80" width="180" height="80" rx="7" fill="none" stroke="#2457D6" stroke-width="1.5"/>
+  <text x="56" y="108" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#171A1F">Deal Pipeline</text>
+  <text x="56" y="128" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#A7ADB5">stage state machine</text>
+  <text x="56" y="144" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#A7ADB5">hold and drop guards</text>
+
+  <!-- Module: Due Diligence -->
+  <rect x="250" y="80" width="180" height="80" rx="7" fill="none" stroke="#171A1F" stroke-width="1.2"/>
+  <text x="266" y="108" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#171A1F">Due Diligence</text>
+  <text x="266" y="128" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#A7ADB5">document requests</text>
+  <text x="266" y="144" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#A7ADB5">checklist progress</text>
+
+  <!-- Module: Risk and Decisions -->
+  <rect x="460" y="80" width="180" height="80" rx="7" fill="none" stroke="#171A1F" stroke-width="1.2"/>
+  <text x="476" y="108" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#171A1F">Risk &amp; Decisions</text>
+  <text x="476" y="128" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#A7ADB5">likelihood &#215; impact scoring</text>
+  <text x="476" y="144" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#A7ADB5">decision log</text>
+
+  <!-- Module: Integration -->
+  <rect x="670" y="80" width="180" height="80" rx="7" fill="none" stroke="#171A1F" stroke-width="1.2"/>
+  <text x="686" y="108" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#171A1F">Integration</text>
+  <text x="686" y="128" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#A7ADB5">post-merger workstreams</text>
+  <text x="686" y="144" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#A7ADB5">task dependencies</text>
+
+  <!-- Flow arrows -->
+  <line x1="222" y1="120" x2="246" y2="120" stroke="#171A1F" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="432" y1="120" x2="456" y2="120" stroke="#171A1F" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="642" y1="120" x2="666" y2="120" stroke="#171A1F" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+  <!-- Connectors to the shared model -->
+  <line x1="130" y1="160" x2="130" y2="220" stroke="#171A1F" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="340" y1="160" x2="340" y2="220" stroke="#171A1F" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="550" y1="160" x2="550" y2="220" stroke="#171A1F" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="760" y1="160" x2="760" y2="220" stroke="#171A1F" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <!-- Shared PostgreSQL model -->
+  <rect x="40" y="220" width="810" height="70" rx="7" fill="none" stroke="#171A1F" stroke-width="1.2"/>
+  <text x="64" y="250" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#171A1F">PostgreSQL data model</text>
+  <text x="64" y="270" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, monospace" font-size="11" fill="#A7ADB5">db/schema.sql &#8212; 11 tables, enums, foreign keys, constraints</text>
+
+  <!-- Audit log -->
+  <rect x="628" y="232" width="198" height="46" rx="6" fill="none" stroke="#171A1F" stroke-width="1"/>
+  <text x="727" y="252" text-anchor="middle" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, monospace" font-size="12" fill="#171A1F">audit_log</text>
+  <text x="727" y="268" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#A7ADB5">append-only</text>
+</svg>
