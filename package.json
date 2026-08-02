@@ -22,7 +22,8 @@
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "example": "tsx examples/deal-lifecycle.ts"
+    "example": "tsx examples/deal-lifecycle.ts",
+    "example:seller": "tsx examples/seller-journey.ts"
   },
   "repository": {
     "type": "git",
